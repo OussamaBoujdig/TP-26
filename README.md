@@ -9,4 +9,5 @@
 <img width="867" height="332" alt="Screenshot 2025-12-31 190252" src="https://github.com/user-attachments/assets/e0244786-dd80-43de-a814-d9b7cb1c71c3" />
 <img width="1062" height="661" alt="Screenshot 2025-12-31 190347" src="https://github.com/user-attachments/assets/4855c270-5642-4829-bb19-69f6b91c16e6" />
 <img width="941" height="636" alt="Screenshot 2025-12-31 190602" src="https://github.com/user-attachments/assets/d3caeb89-bf0c-4dd7-bd99-c17a8f57a9ef" />
-<img width="1079" height="227" alt="Screenshot 2025-12-31 190843" src="https://github.com/user-attachments/assets/5b1474db-72d7-4b05-a5b4-90c486b6737c" />
+<img width="1110" height="286" alt="Screenshot 2025-12-31 195100" src="https://github.com/user-attachments/assets/9052757d-0464-400a-beb0-325098230133" />
+
